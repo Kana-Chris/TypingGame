@@ -1,0 +1,7 @@
+﻿  main.cpp
+C:\Users\81909\source\repos\TypingGame\TypingGame\main.cpp(43,17): warning C4244: '初期化中': '_Rep' から 'double' への変換です。データが失われる可能性があります。
+C:\Users\81909\source\repos\TypingGame\TypingGame\main.cpp(43,17): warning C4244:         with
+C:\Users\81909\source\repos\TypingGame\TypingGame\main.cpp(43,17): warning C4244:         [
+C:\Users\81909\source\repos\TypingGame\TypingGame\main.cpp(43,17): warning C4244:             _Rep=__int64
+C:\Users\81909\source\repos\TypingGame\TypingGame\main.cpp(43,17): warning C4244:         ]
+  TypingGame.vcxproj -> C:\Users\81909\source\repos\TypingGame\x64\Debug\TypingGame.exe
